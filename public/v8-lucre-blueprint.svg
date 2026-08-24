@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-labelledby="title desc">
+  <title id="title">Motor V8 Lucre</title>
+  <desc id="desc">Ilustração vetorial frontal de um motor V8 em linhas vermelhas finas.</desc>
+  <defs>
+    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="bolt"><circle r="5"/><circle r="1.4" fill="#d01416" stroke="none"/></g>
+    <g id="coil">
+      <path d="M0 0l24-13 20 13-4 27-25 12-19-15z"/>
+      <path d="M8 2l17-8 11 8-3 17-16 8-12-10zM13 34l8 12m13-24 10 10"/>
+    </g>
+    <g id="left-bank">
+      <path d="M318 176L205 112l-64 15-48 78-13 180 46 82 120-16 69-92z"/>
+      <path d="M283 187l-88-49-44 12-31 62-9 148 33 70 93-14 53-73z"/>
+      <path d="M253 207l-61-36-28 8-21 45-5 111 23 49 66-9 38-53z"/>
+      <path d="M184 151l-20-31-33-6-25 27 10 26m32-36 12 21M119 180l-30 20-13 45 16 21m57-89-34 17-13 40 14 19"/>
+      <path d="M113 276l-39 23-5 46 28 28m45-78-37 17-6 36 28 21M130 394l-33 17 4 42 37 18"/>
+      <path d="M219 151l-1-53-25-20-34 13-3 31m87 45 7-57-19-28-26 8m66 96 13-47-13-27-24 1"/>
+      <path d="M128 214l-41-29-15 10 27 40m37 22-45-15-11 15 41 27m15 36-49 0-7 18 47 17"/>
+      <path d="M151 378l-51 15-2 19 47 3m45-254-8 217m31-201-8 195m34-174-9 163"/>
+      <path d="M176 208l23 17 20-10 9-28m-63 85 28 13 23-14 8-26m-61 91 27 12 27-14 6-25"/>
+      <path d="M270 225l32 20-15 22-32-17m25 51 24 22-18 18-28-22m-4 52 20 22-22 17-21-25"/>
+      <use href="#coil" x="84" y="142" transform="rotate(-29 84 142)"/>
+      <use href="#coil" x="70" y="225" transform="rotate(-18 70 225)"/>
+      <use href="#coil" x="67" y="315" transform="rotate(-10 67 315)"/>
+      <use href="#coil" x="78" y="399" transform="rotate(7 78 399)"/>
+      <use href="#bolt" x="148" y="167"/><use href="#bolt" x="130" y="257"/><use href="#bolt" x="128" y="352"/>
+      <use href="#bolt" x="173" y="423"/><use href="#bolt" x="245" y="394"/><use href="#bolt" x="282" y="299"/>
+      <path d="M93 461l-25 26 5 75 42 19 36-19-2-60-26-35z"/>
+      <path d="M77 496l-30 7-16 41 17 39 35-4m64-71 34 12 5 46-27 30-36-17"/>
+      <circle cx="108" cy="533" r="28"/><circle cx="108" cy="533" r="15"/>
+      <path d="M144 447l54 17 36 51-11 95-53 29-62-29 1-30m35-88 43 15 18 29-8 52-35 20-40-16"/>
+    </g>
+  </defs>
+
+  <rect width="760" height="900" fill="none"/>
+  <g id="engine-art" fill="none" stroke="#d01416" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" filter="url(#redGlow)" vector-effect="non-scaling-stroke">
+    <g opacity=".48" stroke-width="1">
+      <path d="M380 54v782M71 452h618" stroke-dasharray="3 10"/>
+      <ellipse cx="380" cy="445" rx="286" ry="361" stroke-dasharray="4 14"/>
+    </g>
+
+    <use href="#left-bank"/>
+    <use href="#left-bank" transform="translate(760 0) scale(-1 1)"/>
+
+    <g id="intake">
+      <path d="M263 180Q380 98 497 180L486 397Q380 433 274 397z"/>
+      <path d="M281 174Q380 122 479 174M276 215Q380 156 484 215M273 257Q380 194 487 257M271 301Q380 237 489 301M270 346Q380 286 490 346"/>
+      <path d="M303 167v222m154-222v222M331 150l-8 252m106-252 8 252"/>
+      <path d="M261 181l17-50 47-23h110l47 23 17 50M316 108l16-36h96l16 36"/>
+      <path d="M340 72l12-23h57l12 23M354 49l8-21h36l9 21"/>
+      <use href="#bolt" x="289" y="185"/><use href="#bolt" x="471" y="185"/>
+      <use href="#bolt" x="286" y="350"/><use href="#bolt" x="474" y="350"/>
+    </g>
+
+    <g id="front-block">
+      <path d="M244 394l62-39h148l62 39 31 135-54 154-70 37h-86l-70-37-54-154z"/>
+      <path d="M276 409l47-28h114l47 28 25 115-42 127-60 29h-54l-60-29-42-127z"/>
+      <path d="M319 395l-21 83 31 53h102l31-53-21-83"/>
+      <path d="M296 570l-26 54 35 69 75 26 75-26 35-69-26-54"/>
+      <path d="M260 442h-38l-23 37 15 44 38 3m248-84h38l23 37-15 44-38 3"/>
+      <path d="M247 561l-52 39-7 55 49 26 45-31m231-89 52 39 7 55-49 26-45-31"/>
+      <use href="#bolt" x="275" y="431"/><use href="#bolt" x="485" y="431"/>
+      <use href="#bolt" x="260" y="543"/><use href="#bolt" x="500" y="543"/>
+      <use href="#bolt" x="298" y="648"/><use href="#bolt" x="462" y="648"/>
+    </g>
+
+    <g id="throttle">
+      <circle cx="380" cy="466" r="76"/><circle cx="380" cy="466" r="62"/><circle cx="380" cy="466" r="45"/>
+      <circle cx="380" cy="466" r="8"/><path d="M318 443h124M318 489h124M357 405v122m46-122v122" opacity=".55"/>
+      <path d="M326 410l-18-22-25 8-8 29m159-15 18-22 25 8 8 29"/>
+    </g>
+
+    <g id="belt-drive">
+      <path d="M311 542l-37 82 33 124h146l33-124-37-82"/>
+      <ellipse cx="380" cy="628" rx="94" ry="74"/>
+      <ellipse cx="380" cy="628" rx="76" ry="57"/>
+      <circle cx="380" cy="628" r="30"/><circle cx="380" cy="628" r="18"/><circle cx="380" cy="628" r="6"/>
+      <path d="M351 621h58M380 599v58M360 607l40 42M400 607l-40 42" opacity=".7"/>
+      <ellipse cx="380" cy="772" rx="113" ry="75"/><ellipse cx="380" cy="772" rx="91" ry="58"/>
+      <ellipse cx="380" cy="772" rx="42" ry="30"/><ellipse cx="380" cy="772" rx="25" ry="17"/><circle cx="380" cy="772" r="7"/>
+      <path d="M292 719l-24 29 3 55 31 41h156l31-41 3-55-24-29"/>
+      <path d="M303 683l-28 13-4 33m186-46 28 13 4 33M309 825l25 27h92l25-27"/>
+      <use href="#bolt" x="294" y="731"/><use href="#bolt" x="466" y="731"/>
+      <use href="#bolt" x="311" y="814"/><use href="#bolt" x="449" y="814"/>
+    </g>
+
+    <g opacity=".62" stroke-width="1">
+      <path d="M232 127Q380 46 528 127M205 102Q380 9 555 102M181 80Q380-29 579 80"/>
+      <path d="M181 80l21 5m357-5-21 5M206 102l18 3m330-3-18 3"/>
+      <path d="M111 635Q380 723 649 635M144 681Q380 752 616 681" stroke-dasharray="5 9"/>
+    </g>
+  </g>
+</svg>
